@@ -1,16 +1,16 @@
 {
   "payload": {
     "schema": 1,
-    "release": "4c50937ee4181aad91509dd384253cb801ab7d95",
-    "version": "2026.12.02.46788761022",
-    "sequence": 46788761022,
+    "release": "4f305bafdec8fa975022688a336149db769954e5",
+    "version": "2026.12.02.46792268223",
+    "sequence": 46792268223,
     "notes": "已通過測試的專案管理更新",
-    "published_at": "2026-12-02T01:39:29.294567+00:00",
+    "published_at": "2026-12-02T02:05:19.109776+00:00",
     "package": {
-      "url": "https://github.com/Cheng-Work/project-manager-updates/releases/download/v2026.12.02.46788761022/ProjectManager-update-Windows-x64.zip",
-      "size": 9680460,
-      "sha256": "e25370e00c3596e60fe1d5b0877a7452b8bcd7e6a49816a0fca1988d556ef83f"
+      "url": "https://github.com/Cheng-Work/project-manager-updates/releases/download/v2026.12.02.46792268223/ProjectManager-update-Windows-x64.zip",
+      "size": 9684419,
+      "sha256": "55afdb9f0e677aa6c615e12cc92fbc55cfaec01e895f910344f1b2a4d5f4dfe7"
     }
   },
-  "signature": "OhpJDXir5LdJSfhhCmc/sgMje19jj3diAzvI9sO0dav8tEGlS41zx2f76OKpkSfmm/E2C2w2s6S+r4agSqP6Ag=="
+  "signature": "e80/bmRSoKcxLVWdapSy6uNSXlp6m4BvTNlM8q29elMVw9h/BABQ1oJul++2Uu+SPaXbL1iu6ezAwahn0zbkAQ=="
 }
